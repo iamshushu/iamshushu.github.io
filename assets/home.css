@@ -54,9 +54,7 @@ h3:first-child { margin-top: 0; }
 .row strong, h4 { font-weight: 650; }
 .row p, .authors { color: var(--muted); font-size: .94rem; margin-top: .15rem; }
 .authors strong { font-weight: 750; color: var(--ink); white-space: nowrap; }
-.row .pub-venue { font-size: .88rem; color: var(--link); }
-.venue-with-award { display: flex; align-items: center; gap: .55rem; }
-.venue-with-award .award-mark { margin-top: 0; text-wrap: balance; }
+.paper > div:only-child { grid-column: 1 / -1; }
 .date { font-size: .88rem; font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--muted); padding-top: .1rem; }
 .project-meta { display: flex; flex-direction: column; align-items: flex-start; gap: .08rem; font-size: .8rem; color: var(--muted); }
 .paper { display: grid; grid-template-columns: minmax(8.5rem, 27%) minmax(0, 1fr); gap: 1.15rem; align-items: center; padding-block: .9rem; }
@@ -80,7 +78,7 @@ h4 { line-height: 1.42; font-size: 1.06rem; }
 h4 a, .row strong a { color: inherit; text-decoration-color: #b1c6bf; }
 .award-mark { color: #674600; background: #fbf1d9; display: inline-block; border-radius: .3rem; margin-top: .3rem; padding: .08rem .42rem; font-size: .82rem; font-weight: 650; }
 .paper-badges { display: inline-flex; align-items: center; flex-wrap: wrap; gap: .25rem .4rem; }
-.paper-badges .award-mark { margin: 0; font-size: .83rem; line-height: 1.45; padding-block: .1rem; white-space: nowrap; }
+.paper-badges .award-mark { margin: 0; font-size: .83rem; line-height: 1.45; padding-block: .1rem; }
 .patent-status { display: inline-block; margin-inline-end: .22rem; padding: .06rem .45rem; border-radius: .3rem; font-size: .82rem; font-weight: 700; vertical-align: .07em; }
 .patent-status.granted { color: #175641; background: #e2f1e9; }
 .patent-status.filed { color: #754708; background: #fbefd8; }
